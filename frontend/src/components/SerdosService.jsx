@@ -24,7 +24,7 @@ const fadeUp = {
 
 const problems = [
   'Bingung mulai rekaman dari mana',
-  'Tidak terbiasa berbicara di depan kamera',
+  'Butuh divideokan pada saat pengajaran',
   'Kualitas audio dan pencahayaan kurang maksimal',
   'Tidak punya waktu untuk editing',
   'Kesulitan membuat cover/thumbnail yang rapi',
