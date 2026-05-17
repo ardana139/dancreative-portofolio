@@ -4,9 +4,9 @@ import { AtSign, Mail, MessageCircle, Phone, Send } from 'lucide-react'
 import { contactApi, shouldUseBackend } from '../lib/api'
 
 const contactInfo = [
-  { icon: Phone, label: 'WhatsApp', value: '+62 812-3456-7890', href: 'https://wa.me/6281234567890' },
+  { icon: Phone, label: 'WhatsApp', value: '+62 851-5613-6263', href: 'https://wa.me/6285156136263' },
   { icon: Mail, label: 'Email', value: 'hello@dancreative.id', href: 'mailto:hello@dancreative.id' },
-  { icon: AtSign, label: 'Instagram', value: '@dancreative.id', href: 'https://instagram.com/dancreative.id' },
+  { icon: AtSign, label: 'Instagram', value: '@dan.creative.id', href: 'https://instagram.com/dan.creative.id' },
 ]
 
 function Contact() {
@@ -189,7 +189,7 @@ function Contact() {
               Kirim Pesan
             </button>
             <a
-              href={`https://wa.me/6281234567890?text=${whatsappMessage}`}
+              href={`https://wa.me/6285156136263?text=${whatsappMessage}`}
               target="_blank"
               rel="noreferrer"
               className="inline-flex flex-1 items-center justify-center gap-2 rounded-full border border-white/12 bg-white/[0.06] px-6 py-3.5 text-sm font-semibold text-white transition hover:-translate-y-1 hover:bg-white/[0.1]"

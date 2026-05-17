@@ -13,7 +13,7 @@ import {
 } from 'lucide-react'
 
 const whatsappLink =
-  'https://wa.me/628xxxxxxxxxx?text=Halo%20Dan%20Creative,%20saya%20ingin%20konsultasi%20jasa%20video%20sertifikasi%20dosen'
+  'https://wa.me/6285156136263?text=Halo%20Dan%20Creative,%20saya%20ingin%20konsultasi%20jasa%20video%20sertifikasi%20dosen'
 
 const fadeUp = {
   initial: { opacity: 0, y: 24 },
